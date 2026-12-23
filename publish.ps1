@@ -1,4 +1,4 @@
-# 簿記3級 ネット試験練習 を GitHub Pages に公開する
+﻿# 簿記3級 ネット試験練習 を GitHub Pages に公開する
 #   1) _build\merge.py --write で問題データを結合し index.html を作り直す
 #   2) commit → push（1分ほどで https://masatopapa.github.io/boki3-cbt/ に反映。
 #      sw.js がネット優先なので、使っている人は次に開いたときに自動で新版になる）
